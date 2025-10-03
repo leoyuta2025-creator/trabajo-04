@@ -1,0 +1,148 @@
+body{
+    background-color: #333333;
+}
+.bandera{
+    background-color: #cccccc;
+    width: 500px;
+    height: 300px;
+    margin: 20px;
+    float: left;
+}
+.ale1{
+    background-color: black;
+    height: 33.33%;
+}
+.ale2{
+    background-color: #dd0000;
+    height:33.33%;
+} 
+.ale3{
+    background-color: #ffce8e;
+    height:33.33%;
+} 
+.fra1{
+    background-color: blue;
+    width: 33.33%;
+    height: 100%;
+    float: left;
+}
+.fra2{
+    background-color: white;
+    width: 33.33%;
+    height: 100%;
+    float: left;
+}
+.fra3{
+    background-color: red;
+    width: 33.33%;
+    height: 100%;
+    float: left;
+}
+.ara1{
+    background-color: red;
+    width: 33.33%;
+    height: 100% ;
+    float: left;
+}
+.ara2{
+    background-color: white;
+    height: 100px;
+}
+.ara2a{
+    background-color: green;
+    height: 100px;
+}
+.ara2b{
+    background-color: white;
+    height: 100px;
+}
+.ara2c{
+    background-color: black;
+    height: 100px;
+}
+.ca1{
+    background-color: red;
+    width: 25%;
+    height: 100%;
+    float: left;
+}
+.ca2{
+    background-color: white;
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+.ca3{
+    background-color: red;
+    width: 25%;
+    height: 100%;
+    float: left;
+}
+.colo1{
+    background-color: yellow;
+    height: 60%;
+}
+.colo2{
+    background-color: rgb(40, 90, 226);
+    height: 20%;
+}
+.colo3{
+    background-color: red;
+    height: 20%;
+}
+.costa1{
+    background-color: blue;
+    height: 15%;
+}
+.costa2{
+    background-color: white;
+    height: 15%;
+}
+.costa3{
+    background-color: red;
+    height: 40%;
+}
+.costa4{
+    background-color: white;
+    height: 15%;
+}
+.costa5{
+    background-color: blue;
+    height: 15%;
+}
+.chi1{
+    background-color: blue;
+    width: 33.33%;
+    height: 50% ;
+    float: left;
+}
+.chi2{
+    background-color: white;
+    height: 100px;
+}
+.chi2a{
+    background-color: white;
+    height: 150%;
+}
+.chi2b{
+    background-color: red;
+    height: 150% ;
+}
+.mada1{
+    background-color: white;
+    width: 33.33%;
+    height: 100% ;
+    float: left;
+}
+.mada2{
+    background-color: orange;
+    height: 100%;
+}
+.mada2a{
+    background-color: orange;
+    height: 50%;
+}
+.mada2b{
+    background-color: green;
+    height: 50%;
+}
